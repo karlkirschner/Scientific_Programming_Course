@@ -1,0 +1,1863 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="943.7959"
+   height="1609.1816"
+   viewBox="0 0 943.7959 1609.1816"
+   version="1.1"
+   id="svg439"
+   sodipodi:docname="precision_recall_alex_hagg.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:export-filename="precision_recall_alex_hagg.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview441"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.6726733"
+     inkscape:cx="184.4353"
+     inkscape:cy="705.15863"
+     inkscape:window-width="2727"
+     inkscape:window-height="1205"
+     inkscape:window-x="2050"
+     inkscape:window-y="91"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg439" />
+  <defs
+     id="defs16">
+    <style
+       id="style2">
+      .title { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #1a1a1a; }
+      .label-main { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #1a1a1a; }
+      .label-tp { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #2f5722; }
+      .label-fp { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #7c2424; }
+      .label-fn { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #4a5a42; }
+      .label-tn { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #2b2b2b; }
+      .label-note { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 13px; fill: #4d5c45; }
+      .label-note-gray { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 13px; fill: #666666; }
+      .sub-q { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 15px; fill: #6e6e6e; }
+      .eq-text { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; fill: #1a1a1a; }
+      .eq-bold { font-family: &quot;DejaVu Sans&quot;, Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #1a1a1a; }
+      .dot-rel { fill: #787878; }
+      .dot-irrel { fill: none; stroke: #787878; stroke-width: 4; }
+    </style>
+    <clipPath
+       id="clip-p1-left">
+      <rect
+         x="40"
+         y="108"
+         width="210"
+         height="432"
+         id="rect4" />
+    </clipPath>
+    <clipPath
+       id="clip-p1-right">
+      <rect
+         x="250"
+         y="108"
+         width="210"
+         height="432"
+         id="rect7" />
+    </clipPath>
+    <clipPath
+       id="clip-p1-circle">
+      <circle
+         cx="250"
+         cy="324"
+         r="152"
+         id="circle10" />
+    </clipPath>
+    <clipPath
+       id="clip-mini-circle">
+      <circle
+         cx="362"
+         cy="766"
+         r="22"
+         id="circle13" />
+    </clipPath>
+  </defs>
+  <line
+     x1="478.7959"
+     y1="0"
+     x2="478.7959"
+     y2="1609.1816"
+     stroke="#cccccc"
+     stroke-width="1.94015"
+     stroke-dasharray="6, 6"
+     id="line20" />
+  <line
+     x1="13.795898"
+     y1="799"
+     x2="943.7959"
+     y2="799"
+     stroke="#cccccc"
+     stroke-width="2"
+     stroke-dasharray="6, 6"
+     id="line22" />
+  <g
+     id="dots-template"
+     display="none"
+     transform="translate(-1.2041016,-15)" />
+  <text
+     x="8.7958984"
+     y="19"
+     class="title"
+     id="text25">1. Precision = 0.625, Recall ≈ 0.42</text>
+  <text
+     x="143.41797"
+     y="57"
+     text-anchor="middle"
+     class="label-main"
+     id="text27">relevant elements</text>
+  <path
+     d="M 40.795898,79 V 69 H 246.7959 v 10"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="path29" />
+  <rect
+     x="38.795898"
+     y="93"
+     width="210"
+     height="432"
+     fill="#cbd5c3"
+     id="rect31" />
+  <rect
+     x="248.7959"
+     y="93"
+     width="210"
+     height="432"
+     fill="#ededed"
+     id="rect33" />
+  <circle
+     cx="250"
+     cy="324"
+     r="152"
+     fill="#bbf296"
+     clip-path="url(#clip-p1-left)"
+     id="circle35"
+     transform="translate(-1.2041016,-15)" />
+  <circle
+     cx="250"
+     cy="324"
+     r="152"
+     fill="#f9a49c"
+     clip-path="url(#clip-p1-right)"
+     id="circle37"
+     transform="translate(-1.2041016,-15)" />
+  <circle
+     cx="248.7959"
+     cy="309"
+     r="152"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="3"
+     id="circle39"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="143.7959"
+     y="119"
+     text-anchor="middle"
+     class="label-fn"
+     id="text41"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+       id="tspan1252">false negatives</tspan></text>
+  <text
+     x="353.7959"
+     y="119"
+     text-anchor="middle"
+     class="label-tn"
+     id="text43"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+       id="tspan1254">true negatives</tspan></text>
+  <text
+     x="168.7959"
+     y="299"
+     text-anchor="middle"
+     class="label-tp"
+     id="text45"><tspan
+       sodipodi:role="line"
+       id="tspan1307"
+       x="168.7959"
+       y="299"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1302">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1309"
+       x="168.7959"
+       y="321.5"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1311">positives</tspan></tspan></text>
+  <text
+     x="328.7959"
+     y="299.51855"
+     text-anchor="middle"
+     class="label-fp"
+     id="text47"><tspan
+       sodipodi:role="line"
+       id="tspan1314"
+       x="328.7959"
+       y="299.51855"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1304">false</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1316"
+       x="328.7959"
+       y="322.01855"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1318">positives</tspan></tspan></text>
+  <circle
+     cx="70.795898"
+     cy="159"
+     r="7.5"
+     class="dot-rel"
+     id="circle49" />
+  <circle
+     cx="118.7959"
+     cy="169"
+     r="7.5"
+     class="dot-rel"
+     id="circle51" />
+  <circle
+     cx="206.7959"
+     cy="141"
+     r="7.5"
+     class="dot-rel"
+     id="circle53" />
+  <circle
+     cx="70.795898"
+     cy="231"
+     r="7.5"
+     class="dot-rel"
+     id="circle55" />
+  <circle
+     cx="88.795898"
+     cy="411"
+     r="7.5"
+     class="dot-rel"
+     id="circle57" />
+  <circle
+     cx="72.795898"
+     cy="480"
+     r="7.5"
+     class="dot-rel"
+     id="circle59" />
+  <circle
+     cx="174.7959"
+     cy="484"
+     r="7.5"
+     class="dot-rel"
+     id="circle61" />
+  <circle
+     cx="158.7959"
+     cy="259"
+     r="7.5"
+     class="dot-rel"
+     id="circle63" />
+  <circle
+     cx="210.7959"
+     cy="229"
+     r="7.5"
+     class="dot-rel"
+     id="circle65" />
+  <circle
+     cx="152.7959"
+     cy="365"
+     r="7.5"
+     class="dot-rel"
+     id="circle67" />
+  <circle
+     cx="193.7959"
+     cy="349"
+     r="7.5"
+     class="dot-rel"
+     id="circle69" />
+  <circle
+     cx="218.7959"
+     cy="412"
+     r="7.5"
+     class="dot-rel"
+     id="circle71" />
+  <circle
+     cx="278.7959"
+     cy="239"
+     r="7.5"
+     class="dot-irrel"
+     id="circle73" />
+  <circle
+     cx="338.7959"
+     cy="355"
+     r="7.5"
+     class="dot-irrel"
+     id="circle75" />
+  <circle
+     cx="283.7959"
+     cy="409"
+     r="7.5"
+     class="dot-irrel"
+     id="circle77" />
+  <circle
+     cx="308.7959"
+     cy="143"
+     r="7.5"
+     class="dot-irrel"
+     id="circle79" />
+  <circle
+     cx="408.7959"
+     cy="157"
+     r="7.5"
+     class="dot-irrel"
+     id="circle81" />
+  <circle
+     cx="420.7959"
+     cy="261"
+     r="7.5"
+     class="dot-irrel"
+     id="circle83" />
+  <circle
+     cx="418.7959"
+     cy="404"
+     r="7.5"
+     class="dot-irrel"
+     id="circle85" />
+  <circle
+     cx="348.7959"
+     cy="465"
+     r="7.5"
+     class="dot-irrel"
+     id="circle87" />
+  <circle
+     cx="283.7959"
+     cy="495"
+     r="7.5"
+     class="dot-irrel"
+     id="circle89" />
+  <circle
+     cx="408.7959"
+     cy="497"
+     r="7.5"
+     class="dot-irrel"
+     id="circle91" />
+  <line
+     x1="248.79816"
+     y1="459.37387"
+     x2="249.39691"
+     y2="553.59741"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="line93"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="249.87889"
+     y="571"
+     text-anchor="middle"
+     class="label-main"
+     id="text95">retrieved elements</text>
+  <text
+     x="33.18956"
+     y="703.67078"
+     class="eq-text"
+     id="text101">Precision =</text>
+  <path
+     d="m 162.7959,645 a 22,22 0 0 0 0,44 z"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="path103"
+     style="stroke:#3465a4;stroke-width:2;fill:#bbf296;fill-opacity:1" />
+  <line
+     x1="136.7959"
+     y1="696.96033"
+     x2="190.7959"
+     y2="696.96033"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line105" />
+  <path
+     d="m 162.7959,709 a 22,22 0 0 0 0,44 z"
+     fill="#89d368"
+     id="path107"
+     style="fill:#bbf296;fill-opacity:1" />
+  <path
+     d="m 162.7959,709 a 22,22 0 0 1 0,44 z"
+     fill="#f2695c"
+     id="path109"
+     style="stroke:none;stroke-width:2;fill:#f9a49c;fill-opacity:1" />
+  <circle
+     cx="162.7959"
+     cy="731"
+     r="22"
+     fill="none"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="circle111"
+     style="stroke:#3465a4;stroke-width:2" />
+  <text
+     x="121.15094"
+     y="789.08173"
+     class="eq-bold"
+     id="text113">= 0.625</text>
+  <text
+     x="193.97061"
+     y="702.59412"
+     class="eq-bold"
+     id="text113-1"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653"
+       x="193.97061"
+       y="702.59412">=</tspan></text>
+  <text
+     x="388.23264"
+     y="702.59412"
+     class="eq-bold"
+     id="text113-1-3"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-7"
+       x="388.23264"
+       y="702.59412">=</tspan></text>
+  <line
+     x1="254.7959"
+     y1="589"
+     x2="254.7959"
+     y2="783"
+     stroke="#7a7a7a"
+     stroke-width="1.5"
+     id="line115" />
+  <text
+     x="259.67691"
+     y="703.67078"
+     class="eq-text"
+     id="text121">Recall =</text>
+  <path
+     d="m 375.7959,645 a 22,22 0 0 0 0,44 z"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="path123"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+  <line
+     x1="336.7959"
+     y1="696.96033"
+     x2="388.7959"
+     y2="696.96033"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line125" />
+  <rect
+     x="346.7959"
+     y="708"
+     width="31.24342"
+     height="58"
+     fill="#779a61"
+     id="rect127"
+     style="fill:#cbd5c3;fill-opacity:1;stroke-width:1.02051" />
+  <path
+     d="m 376.79591,715 a 22,22 0 0 0 0,44 z"
+     fill="#89d368"
+     id="path129"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+  <text
+     x="321.43768"
+     y="789.08173"
+     class="eq-bold"
+     id="text131">≈ 0.42</text>
+  <text
+     x="484.7959"
+     y="19"
+     class="title"
+     id="text134">2. Precision = 1.0, Recall = 0.25</text>
+  <text
+     x="603.41797"
+     y="57"
+     text-anchor="middle"
+     class="label-main"
+     id="text136">relevant elements</text>
+  <path
+     d="M 500.7959,79 V 69 h 206 v 10"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="path138" />
+  <rect
+     x="498.7959"
+     y="93"
+     width="210"
+     height="432"
+     fill="#cbd5c3"
+     id="rect140" />
+  <rect
+     x="708.7959"
+     y="93"
+     width="210"
+     height="432"
+     fill="#ededed"
+     id="rect142" />
+  <text
+     x="603.7959"
+     y="119"
+     text-anchor="middle"
+     class="label-fn"
+     id="text146"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+       id="tspan1256">false negatives</tspan></text>
+  <text
+     x="813.7959"
+     y="119"
+     text-anchor="middle"
+     class="label-tn"
+     id="text148"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+       id="tspan1258">true negatives</tspan></text>
+  <g
+     id="g9626"
+     transform="translate(-15)">
+    <circle
+       cx="618.7959"
+       cy="309"
+       r="84"
+       fill="#bbf296"
+       stroke="#1a1a1a"
+       stroke-width="3"
+       id="circle144"
+       style="stroke:#3465a4;stroke-width:4" />
+    <line
+       x1="619.7959"
+       y1="393"
+       x2="619.7959"
+       y2="553"
+       stroke="#1a1a1a"
+       stroke-width="2.2"
+       id="line198"
+       style="stroke:#3465a4;stroke-width:4" />
+  </g>
+  <text
+     x="618.7959"
+     y="299"
+     text-anchor="middle"
+     class="label-tp"
+     id="text150"><tspan
+       sodipodi:role="line"
+       id="tspan1323"
+       x="618.7959"
+       y="299"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1320">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1325"
+       x="618.7959"
+       y="321.5"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1327">positives</tspan></tspan></text>
+  <text
+     x="813.7959"
+     y="315"
+     text-anchor="middle"
+     class="label-note-gray"
+     id="text152">(false positives = 0)</text>
+  <circle
+     cx="530.7959"
+     cy="159"
+     r="7.5"
+     class="dot-rel"
+     id="circle154" />
+  <circle
+     cx="578.7959"
+     cy="169"
+     r="7.5"
+     class="dot-rel"
+     id="circle156" />
+  <circle
+     cx="666.7959"
+     cy="141"
+     r="7.5"
+     class="dot-rel"
+     id="circle158" />
+  <circle
+     cx="530.7959"
+     cy="231"
+     r="7.5"
+     class="dot-rel"
+     id="circle160" />
+  <circle
+     cx="670.7959"
+     cy="229"
+     r="7.5"
+     class="dot-rel"
+     id="circle162" />
+  <circle
+     cx="548.7959"
+     cy="411"
+     r="7.5"
+     class="dot-rel"
+     id="circle164" />
+  <circle
+     cx="678.7959"
+     cy="412"
+     r="7.5"
+     class="dot-rel"
+     id="circle166" />
+  <circle
+     cx="532.7959"
+     cy="480"
+     r="7.5"
+     class="dot-rel"
+     id="circle168" />
+  <circle
+     cx="634.7959"
+     cy="484"
+     r="7.5"
+     class="dot-rel"
+     id="circle170" />
+  <circle
+     cx="618.7959"
+     cy="259"
+     r="7.5"
+     class="dot-rel"
+     id="circle172" />
+  <circle
+     cx="612.7959"
+     cy="365"
+     r="7.5"
+     class="dot-rel"
+     id="circle174" />
+  <circle
+     cx="653.7959"
+     cy="349"
+     r="7.5"
+     class="dot-rel"
+     id="circle176" />
+  <circle
+     cx="768.7959"
+     cy="143"
+     r="7.5"
+     class="dot-irrel"
+     id="circle178" />
+  <circle
+     cx="868.7959"
+     cy="157"
+     r="7.5"
+     class="dot-irrel"
+     id="circle180" />
+  <circle
+     cx="738.7959"
+     cy="239"
+     r="7.5"
+     class="dot-irrel"
+     id="circle182" />
+  <circle
+     cx="880.7959"
+     cy="261"
+     r="7.5"
+     class="dot-irrel"
+     id="circle184" />
+  <circle
+     cx="798.7959"
+     cy="355"
+     r="7.5"
+     class="dot-irrel"
+     id="circle186" />
+  <circle
+     cx="743.7959"
+     cy="409"
+     r="7.5"
+     class="dot-irrel"
+     id="circle188" />
+  <circle
+     cx="878.7959"
+     cy="404"
+     r="7.5"
+     class="dot-irrel"
+     id="circle190" />
+  <circle
+     cx="808.7959"
+     cy="465"
+     r="7.5"
+     class="dot-irrel"
+     id="circle192" />
+  <circle
+     cx="743.7959"
+     cy="495"
+     r="7.5"
+     class="dot-irrel"
+     id="circle194" />
+  <circle
+     cx="868.7959"
+     cy="497"
+     r="7.5"
+     class="dot-irrel"
+     id="circle196" />
+  <text
+     x="619.7959"
+     y="571"
+     text-anchor="middle"
+     class="label-main"
+     id="text200">retrieved elements</text>
+  <text
+     x="494.11566"
+     y="703.67078"
+     class="eq-text"
+     id="text206">Precision =</text>
+  <line
+     x1="596.7959"
+     y1="696.96033"
+     x2="646.7959"
+     y2="696.96033"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line210" />
+  <text
+     x="585.86737"
+     y="789.08173"
+     class="eq-bold"
+     id="text214">= 1.0</text>
+  <line
+     x1="714.7959"
+     y1="589"
+     x2="714.7959"
+     y2="783"
+     stroke="#7a7a7a"
+     stroke-width="1.5"
+     id="line216" />
+  <g
+     id="g2832"
+     transform="translate(-1.2041016,-15)">
+    <text
+       x="40"
+       y="618"
+       class="sub-q"
+       id="text97">How many <tspan
+   style="font-weight:bold"
+   id="tspan2693">retrieved</tspan> items</text>
+    <text
+       x="40"
+       y="638"
+       class="sub-q"
+       id="text99">are <tspan
+   style="font-weight:bold"
+   id="tspan2695">relevant</tspan>?</text>
+    <text
+       x="266"
+       y="618"
+       class="sub-q"
+       id="text117">How many <tspan
+   style="font-weight:bold"
+   id="tspan2699">relevant</tspan> items</text>
+    <text
+       x="266"
+       y="638"
+       class="sub-q"
+       id="text119">are <tspan
+   style="font-weight:bold"
+   id="tspan2810">retrieved</tspan>?</text>
+    <text
+       x="500"
+       y="618"
+       class="sub-q"
+       id="text202">How many <tspan
+   style="font-weight:bold"
+   id="tspan2701">retrieved</tspan> items</text>
+    <text
+       x="500"
+       y="638"
+       class="sub-q"
+       id="text204">are <tspan
+   style="font-weight:bold"
+   id="tspan2812">relevant</tspan>?</text>
+    <text
+       x="726"
+       y="618"
+       class="sub-q"
+       id="text218">How many <tspan
+   style="font-weight:bold"
+   id="tspan2703">relevant</tspan> items</text>
+    <text
+       x="726"
+       y="638"
+       class="sub-q"
+       id="text220">are <tspan
+   style="font-weight:bold"
+   id="tspan2814">retrieved</tspan>?</text>
+  </g>
+  <text
+     x="719.28955"
+     y="703.67078"
+     class="eq-text"
+     id="text222">Recall =</text>
+  <line
+     x1="796.7959"
+     y1="696.96033"
+     x2="846.7959"
+     y2="696.96033"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line226" />
+  <rect
+     x="801.54565"
+     y="708.04852"
+     width="38.571312"
+     height="57.90303"
+     fill="#779a61"
+     id="rect228"
+     style="fill:#cbd5c3;fill-opacity:1;stroke:#cbd5c3;stroke-width:1.09697;stroke-opacity:1" />
+  <circle
+     cx="820.7959"
+     cy="735"
+     r="14"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="circle230"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+  <text
+     x="783.80646"
+     y="789.08173"
+     class="eq-bold"
+     id="text232">= 0.25</text>
+  <text
+     x="-1.2041016"
+     y="829"
+     class="title"
+     id="text235">3. Precision ≈ 0.67, Recall = 1.0</text>
+  <text
+     x="143.41797"
+     y="867"
+     text-anchor="middle"
+     class="label-main"
+     id="text237">relevant elements</text>
+  <path
+     d="M 40.795898,889 V 879 H 246.7959 v 10"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="path239" />
+  <rect
+     x="38.795898"
+     y="903"
+     width="210"
+     height="432"
+     fill="#bbf296"
+     id="rect241"
+     style="stroke:#3465a4" />
+  <rect
+     x="248.7959"
+     y="903"
+     width="120"
+     height="432"
+     fill="#f9a49c"
+     id="rect243" />
+  <rect
+     x="368.7959"
+     y="903"
+     width="90"
+     height="432"
+     fill="#ededed"
+     id="rect245" />
+  <rect
+     x="38.795898"
+     y="903"
+     width="330"
+     height="432"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="3"
+     id="rect247"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="139.99557"
+     y="922.37714"
+     text-anchor="middle"
+     class="label-note"
+     id="text249">(false negatives = 0)</text>
+  <text
+     x="421.7959"
+     y="1109.0349"
+     text-anchor="middle"
+     class="label-tn"
+     font-size="16"
+     id="text251"><tspan
+       sodipodi:role="line"
+       id="tspan1296"
+       x="421.7959"
+       y="1109.0349"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1268">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1298"
+       x="421.7959"
+       y="1131.5349"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1300">negatives</tspan></tspan></text>
+  <text
+     x="421.7959"
+     y="1197"
+     text-anchor="middle"
+     class="label-tn"
+     font-size="16"
+     id="text253"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+       id="tspan1266" /></text>
+  <text
+     x="143.7959"
+     y="1109.1052"
+     text-anchor="middle"
+     class="label-tp"
+     id="text255"><tspan
+       sodipodi:role="line"
+       id="tspan1271"
+       x="143.7959"
+       y="1109.1052"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1260">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1273"
+       x="143.7959"
+       y="1131.6052"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1275">positives</tspan></tspan></text>
+  <text
+     x="308.7959"
+     y="1109.6238"
+     text-anchor="middle"
+     class="label-fp"
+     id="text257"><tspan
+       sodipodi:role="line"
+       id="tspan1278"
+       x="308.7959"
+       y="1109.6238"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">false</tspan><tspan
+       sodipodi:role="line"
+       id="tspan1280"
+       x="308.7959"
+       y="1132.1238"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">positives</tspan></text>
+  <circle
+     cx="70.795898"
+     cy="969"
+     r="7.5"
+     class="dot-rel"
+     id="circle261" />
+  <circle
+     cx="118.7959"
+     cy="979"
+     r="7.5"
+     class="dot-rel"
+     id="circle263" />
+  <circle
+     cx="206.7959"
+     cy="951"
+     r="7.5"
+     class="dot-rel"
+     id="circle265" />
+  <circle
+     cx="70.795898"
+     cy="1041"
+     r="7.5"
+     class="dot-rel"
+     id="circle267" />
+  <circle
+     cx="158.7959"
+     cy="1069"
+     r="7.5"
+     class="dot-rel"
+     id="circle269" />
+  <circle
+     cx="210.7959"
+     cy="1039"
+     r="7.5"
+     class="dot-rel"
+     id="circle271" />
+  <circle
+     cx="152.7959"
+     cy="1175"
+     r="7.5"
+     class="dot-rel"
+     id="circle273" />
+  <circle
+     cx="193.7959"
+     cy="1159"
+     r="7.5"
+     class="dot-rel"
+     id="circle275" />
+  <circle
+     cx="88.795898"
+     cy="1221"
+     r="7.5"
+     class="dot-rel"
+     id="circle277" />
+  <circle
+     cx="218.7959"
+     cy="1222"
+     r="7.5"
+     class="dot-rel"
+     id="circle279" />
+  <circle
+     cx="72.795898"
+     cy="1290"
+     r="7.5"
+     class="dot-rel"
+     id="circle281" />
+  <circle
+     cx="174.7959"
+     cy="1294"
+     r="7.5"
+     class="dot-rel"
+     id="circle283" />
+  <circle
+     cx="308.7959"
+     cy="953"
+     r="7.5"
+     class="dot-irrel"
+     id="circle285" />
+  <circle
+     cx="278.7959"
+     cy="1049"
+     r="7.5"
+     class="dot-irrel"
+     id="circle287" />
+  <circle
+     cx="338.7959"
+     cy="1165"
+     r="7.5"
+     class="dot-irrel"
+     id="circle289" />
+  <circle
+     cx="283.7959"
+     cy="1219"
+     r="7.5"
+     class="dot-irrel"
+     id="circle291" />
+  <circle
+     cx="348.7959"
+     cy="1275"
+     r="7.5"
+     class="dot-irrel"
+     id="circle293" />
+  <circle
+     cx="283.7959"
+     cy="1305"
+     r="7.5"
+     class="dot-irrel"
+     id="circle295" />
+  <circle
+     cx="408.7959"
+     cy="967"
+     r="7.5"
+     class="dot-irrel"
+     id="circle297" />
+  <circle
+     cx="420.7959"
+     cy="1071"
+     r="7.5"
+     class="dot-irrel"
+     id="circle299" />
+  <circle
+     cx="418.7959"
+     cy="1214"
+     r="7.5"
+     class="dot-irrel"
+     id="circle301" />
+  <circle
+     cx="408.7959"
+     cy="1307"
+     r="7.5"
+     class="dot-irrel"
+     id="circle303" />
+  <line
+     x1="203.7959"
+     y1="1335"
+     x2="203.7959"
+     y2="1363"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="line305"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="203.7959"
+     y="1381"
+     text-anchor="middle"
+     class="label-main"
+     id="text307">retrieved elements</text>
+  <text
+     x="33.84462"
+     y="1513.4476"
+     class="eq-text"
+     id="text313">Precision =</text>
+  <rect
+     x="146.7959"
+     y="1443"
+     width="26"
+     height="54"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect315"
+     style="fill:#bbf296;fill-opacity:1;stroke:none" />
+  <line
+     x1="136.7959"
+     y1="1506.7372"
+     x2="190.7959"
+     y2="1506.7372"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line317" />
+  <rect
+     x="140.04596"
+     y="1514.25"
+     width="40.982086"
+     height="57.499886"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect319"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2.50011" />
+  <rect
+     x="165.7959"
+     y="1515.5087"
+     width="14.027199"
+     height="55.061916"
+     fill="#f2695c"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect321"
+     style="fill:#f9a49c;fill-opacity:1;stroke:none;stroke-width:1.88442" />
+  <text
+     x="121.36273"
+     y="1595.9806"
+     class="eq-bold"
+     id="text323">≈ 0.67</text>
+  <line
+     x1="254.7959"
+     y1="1395"
+     x2="254.7959"
+     y2="1589"
+     stroke="#7a7a7a"
+     stroke-width="1.5"
+     id="line325" />
+  <text
+     x="260.51733"
+     y="1513.4476"
+     class="eq-text"
+     id="text331">Recall =</text>
+  <rect
+     x="346.7959"
+     y="1443"
+     width="28"
+     height="54"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect333"
+     style="fill:#bbf296;fill-opacity:1;stroke:none" />
+  <line
+     x1="336.7959"
+     y1="1506.7372"
+     x2="388.7959"
+     y2="1506.7372"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line335" />
+  <rect
+     x="346.7959"
+     y="1514"
+     width="28"
+     height="58"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect337"
+     style="fill:#bbf296;fill-opacity:1;stroke:none" />
+  <text
+     x="326.33691"
+     y="1595.9806"
+     class="eq-bold"
+     id="text339">= 1.0</text>
+  <text
+     x="514.7959"
+     y="829"
+     class="title"
+     id="text342">4. Precision = 1.0, Recall = 1.0 (Ideal)</text>
+  <text
+     x="603.41797"
+     y="867"
+     text-anchor="middle"
+     class="label-main"
+     id="text344">relevant elements</text>
+  <path
+     d="m 500.7959,889 v -10 h 206 v 10"
+     fill="none"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="path346" />
+  <rect
+     x="708.7959"
+     y="903"
+     width="210"
+     height="432"
+     fill="#ededed"
+     id="rect350" />
+  <rect
+     x="498.7959"
+     y="903"
+     width="210"
+     height="432"
+     fill="#bbf296"
+     stroke="#1a1a1a"
+     stroke-width="3"
+     id="rect348"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="603.42853"
+     y="920.53735"
+     text-anchor="middle"
+     class="label-note"
+     id="text352">(false negatives = 0)</text>
+  <text
+     x="806.06854"
+     y="920.73785"
+     text-anchor="middle"
+     class="label-note-gray"
+     id="text358">(false positives = 0)</text>
+  <circle
+     cx="530.7959"
+     cy="969"
+     r="7.5"
+     class="dot-rel"
+     id="circle360" />
+  <circle
+     cx="578.7959"
+     cy="979"
+     r="7.5"
+     class="dot-rel"
+     id="circle362" />
+  <circle
+     cx="666.7959"
+     cy="951"
+     r="7.5"
+     class="dot-rel"
+     id="circle364" />
+  <circle
+     cx="530.7959"
+     cy="1041"
+     r="7.5"
+     class="dot-rel"
+     id="circle366" />
+  <circle
+     cx="618.7959"
+     cy="1069"
+     r="7.5"
+     class="dot-rel"
+     id="circle368" />
+  <circle
+     cx="670.7959"
+     cy="1039"
+     r="7.5"
+     class="dot-rel"
+     id="circle370" />
+  <circle
+     cx="612.7959"
+     cy="1175"
+     r="7.5"
+     class="dot-rel"
+     id="circle372" />
+  <circle
+     cx="653.7959"
+     cy="1159"
+     r="7.5"
+     class="dot-rel"
+     id="circle374" />
+  <circle
+     cx="548.7959"
+     cy="1221"
+     r="7.5"
+     class="dot-rel"
+     id="circle376" />
+  <circle
+     cx="678.7959"
+     cy="1222"
+     r="7.5"
+     class="dot-rel"
+     id="circle378" />
+  <circle
+     cx="532.7959"
+     cy="1290"
+     r="7.5"
+     class="dot-rel"
+     id="circle380" />
+  <circle
+     cx="634.7959"
+     cy="1294"
+     r="7.5"
+     class="dot-rel"
+     id="circle382" />
+  <circle
+     cx="768.7959"
+     cy="953"
+     r="7.5"
+     class="dot-irrel"
+     id="circle384" />
+  <circle
+     cx="868.7959"
+     cy="967"
+     r="7.5"
+     class="dot-irrel"
+     id="circle386" />
+  <circle
+     cx="738.7959"
+     cy="1049"
+     r="7.5"
+     class="dot-irrel"
+     id="circle388" />
+  <circle
+     cx="880.7959"
+     cy="1071"
+     r="7.5"
+     class="dot-irrel"
+     id="circle390" />
+  <circle
+     cx="798.7959"
+     cy="1165"
+     r="7.5"
+     class="dot-irrel"
+     id="circle392" />
+  <circle
+     cx="743.7959"
+     cy="1219"
+     r="7.5"
+     class="dot-irrel"
+     id="circle394" />
+  <circle
+     cx="878.7959"
+     cy="1214"
+     r="7.5"
+     class="dot-irrel"
+     id="circle396" />
+  <circle
+     cx="808.7959"
+     cy="1275"
+     r="7.5"
+     class="dot-irrel"
+     id="circle398" />
+  <circle
+     cx="743.7959"
+     cy="1305"
+     r="7.5"
+     class="dot-irrel"
+     id="circle400" />
+  <circle
+     cx="868.7959"
+     cy="1307"
+     r="7.5"
+     class="dot-irrel"
+     id="circle402" />
+  <line
+     x1="603.7959"
+     y1="1335"
+     x2="603.7959"
+     y2="1363"
+     stroke="#1a1a1a"
+     stroke-width="2.2"
+     id="line404"
+     style="stroke:#3465a4;stroke-width:4" />
+  <text
+     x="603.7959"
+     y="1381"
+     text-anchor="middle"
+     class="label-main"
+     id="text406">retrieved elements</text>
+  <text
+     x="493.83105"
+     y="1513.4476"
+     class="eq-text"
+     id="text412">Precision =</text>
+  <rect
+     x="606.7959"
+     y="1443"
+     width="28"
+     height="54"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect414"
+     style="stroke:#3465a4;stroke-width:2;fill:#bbf296;fill-opacity:1" />
+  <line
+     x1="596.7959"
+     y1="1506.7372"
+     x2="648.7959"
+     y2="1506.7372"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line416" />
+  <rect
+     x="606.7959"
+     y="1514"
+     width="28"
+     height="58"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect418"
+     style="stroke:#3465a4;stroke-width:2;fill:#bbf296;fill-opacity:1" />
+  <text
+     x="576.19336"
+     y="1595.9806"
+     class="eq-bold"
+     id="text420">= 1.0</text>
+  <line
+     x1="714.7959"
+     y1="1395"
+     x2="714.7959"
+     y2="1589"
+     stroke="#7a7a7a"
+     stroke-width="1.5"
+     id="line422" />
+  <text
+     x="721.0387"
+     y="1513.4476"
+     class="eq-text"
+     id="text428">Recall =</text>
+  <rect
+     x="806.7959"
+     y="1443"
+     width="28"
+     height="54"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect430"
+     style="stroke:#3465a4;stroke-width:2;fill:#bbf296;fill-opacity:1" />
+  <line
+     x1="796.7959"
+     y1="1506.7372"
+     x2="848.7959"
+     y2="1506.7372"
+     stroke="#1a1a1a"
+     stroke-width="2"
+     id="line432" />
+  <rect
+     x="806.7959"
+     y="1514"
+     width="28"
+     height="58"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1.2"
+     id="rect434"
+     style="stroke:#3465a4;stroke-width:2;fill:#bbf296;fill-opacity:1" />
+  <text
+     x="784.35059"
+     y="1595.9806"
+     class="eq-bold"
+     id="text436">= 1.0</text>
+  <text
+     x="603.46631"
+     y="1109.1052"
+     text-anchor="middle"
+     class="label-tp"
+     id="text255-3"
+     style="font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#2f5722"><tspan
+       sodipodi:role="line"
+       id="tspan1271-6"
+       x="603.46631"
+       y="1109.1052"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1260-7">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1273-5"
+       x="603.46631"
+       y="1131.6052"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1275-3">positives</tspan></tspan></text>
+  <text
+     x="817.91754"
+     y="1109.0349"
+     text-anchor="middle"
+     class="label-tn"
+     id="text43-5"
+     style="font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#2b2b2b"><tspan
+       sodipodi:role="line"
+       id="tspan1414"
+       x="817.91754"
+       y="1109.0349"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1254-6">true</tspan></tspan><tspan
+       sodipodi:role="line"
+       id="tspan1416"
+       x="817.91754"
+       y="1131.5349"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
+         id="tspan1418">negatives</tspan></tspan></text>
+  <g
+     id="g2850"
+     transform="translate(18.308471,-75)">
+    <text
+       x="20.487427"
+       y="1482.6571"
+       class="sub-q"
+       id="text97-2"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">How many <tspan
+   style="font-weight:bold"
+   id="tspan2693-9">retrieved</tspan> items</text>
+    <text
+       x="20.487427"
+       y="1502.6571"
+       class="sub-q"
+       id="text99-1"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">are <tspan
+   style="font-weight:bold"
+   id="tspan2695-2">relevant</tspan>?</text>
+    <text
+       x="246.48744"
+       y="1482.6571"
+       class="sub-q"
+       id="text117-7"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">How many <tspan
+   style="font-weight:bold"
+   id="tspan2699-0">relevant</tspan> items</text>
+    <text
+       x="246.48744"
+       y="1502.6571"
+       class="sub-q"
+       id="text119-9"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">are <tspan
+   style="font-weight:bold"
+   id="tspan2804">retrieved</tspan>?</text>
+    <text
+       x="480.48743"
+       y="1482.6571"
+       class="sub-q"
+       id="text202-3"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">How many <tspan
+   style="font-weight:bold"
+   id="tspan2701-6">retrieved</tspan> items</text>
+    <text
+       x="480.48743"
+       y="1502.6571"
+       class="sub-q"
+       id="text204-0"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">are <tspan
+   style="font-weight:bold"
+   id="tspan2806">relevant</tspan>?</text>
+    <text
+       x="706.48743"
+       y="1482.6571"
+       class="sub-q"
+       id="text218-6"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">How many <tspan
+   style="font-weight:bold"
+   id="tspan2703-2">relevant</tspan> items</text>
+    <text
+       x="706.48743"
+       y="1502.6571"
+       class="sub-q"
+       id="text220-6"
+       style="font-size:15px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#6e6e6e">are <tspan
+   style="font-weight:bold"
+   id="tspan2808">retrieved</tspan>?</text>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:64px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold';text-align:center;writing-mode:tb-rl;text-anchor:middle;fill:#41c3ff;stroke:#41c3ff;stroke-width:2"
+     x="224.37228"
+     y="685.51331"
+     id="text4686"><tspan
+       sodipodi:role="line"
+       id="tspan4684"></tspan></text>
+  <g
+     id="g4817"
+     transform="translate(0,1.387146)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8"
+       style="stroke-width:2" />
+    <text
+       x="220.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">5</text>
+    <text
+       x="220.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">8</text>
+  </g>
+  <text
+     x="190.90439"
+     y="1512.371"
+     class="eq-bold"
+     id="text113-1-4"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-78"
+       x="190.90439"
+       y="1512.371">=</tspan></text>
+  <g
+     id="g4817-4"
+     transform="translate(-3.0662189,811.2827)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-5"
+       style="stroke-width:2" />
+    <text
+       x="216.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-03"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+    <text
+       x="216.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-6"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">18</text>
+  </g>
+  <text
+     x="649.26691"
+     y="702.59412"
+     class="eq-bold"
+     id="text113-1-5"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-9"
+       x="649.26691"
+       y="702.59412">=</tspan></text>
+  <g
+     id="g4817-2"
+     transform="translate(455.29627,1.5057983)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-28"
+       style="stroke-width:2" />
+    <text
+       x="220.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-97"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">3</text>
+    <text
+       x="220.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-3"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">3</text>
+  </g>
+  <text
+     x="855.43738"
+     y="702.59412"
+     class="eq-bold"
+     id="text113-1-6"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-1"
+       x="855.43738"
+       y="702.59412">=</tspan></text>
+  <g
+     id="g4817-29"
+     transform="translate(661.46675,1.6332397)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-3"
+       style="stroke-width:2" />
+    <text
+       x="220.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-1"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">3</text>
+    <text
+       x="214.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-9"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+  </g>
+  <g
+     id="g4822">
+    <line
+       x1="407.98199"
+       y1="698.03253"
+       x2="436.17569"
+       y2="698.03253"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-2"
+       style="stroke-width:2" />
+    <text
+       x="416.36105"
+       y="688.25635"
+       class="eq-bold"
+       id="text113-7-0"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">5</text>
+    <text
+       x="410.28244"
+       y="718.78632"
+       class="eq-bold"
+       id="text113-7-9-2"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+  </g>
+  <text
+     x="391.38907"
+     y="1512.371"
+     class="eq-bold"
+     id="text113-1-1"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-0"
+       x="391.38907"
+       y="1512.371">=</tspan></text>
+  <g
+     id="g4817-6"
+     transform="translate(197.41845,811.41014)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-32"
+       style="stroke-width:2" />
+    <text
+       x="214.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-06"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+    <text
+       x="214.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-1"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+  </g>
+  <text
+     x="654.21301"
+     y="1512.371"
+     class="eq-bold"
+     id="text113-1-55"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-4"
+       x="654.21301"
+       y="1512.371">=</tspan></text>
+  <g
+     id="g4817-25-4"
+     transform="translate(462.24979,811.41014)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-4-3"
+       style="stroke-width:2" />
+    <text
+       x="214.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-7-0"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+    <text
+       x="214.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-4-7"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+  </g>
+  <text
+     x="857.48047"
+     y="1512.371"
+     class="eq-bold"
+     id="text113-1-37"
+     style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a"><tspan
+       sodipodi:role="line"
+       id="tspan4653-45"
+       x="857.48047"
+       y="1512.371">=</tspan></text>
+  <g
+     id="g4817-25"
+     transform="translate(665.50984,811.41014)">
+    <line
+       x1="212.55267"
+       y1="696.51794"
+       x2="240.74637"
+       y2="696.51794"
+       stroke="#1a1a1a"
+       stroke-width="1.44514"
+       id="line105-8-4"
+       style="stroke-width:2" />
+    <text
+       x="214.93175"
+       y="686.74176"
+       class="eq-bold"
+       id="text113-7-7"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+    <text
+       x="214.85312"
+       y="717.27173"
+       class="eq-bold"
+       id="text113-7-9-4"
+       style="font-weight:700;font-size:18px;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;fill:#1a1a1a">12</text>
+  </g>
+  <circle
+     cx="817.6297"
+     cy="671.37854"
+     r="14"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="circle230-8"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+  <circle
+     cx="619.93268"
+     cy="674.20782"
+     r="14"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="circle230-6"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+  <circle
+     cx="621.21643"
+     cy="720.6391"
+     r="14"
+     fill="#89d368"
+     stroke="#4c8432"
+     stroke-width="1"
+     id="circle230-88"
+     style="fill:#bbf296;fill-opacity:1;stroke:#3465a4;stroke-width:2" />
+</svg>
