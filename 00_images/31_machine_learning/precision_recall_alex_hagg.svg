@@ -24,9 +24,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="1.6726733"
-     inkscape:cx="184.4353"
-     inkscape:cy="705.15863"
+     inkscape:zoom="0.83633665"
+     inkscape:cx="451.37326"
+     inkscape:cy="1185.5274"
      inkscape:window-width="2727"
      inkscape:window-height="1205"
      inkscape:window-x="2050"
@@ -112,7 +112,7 @@
      x="8.7958984"
      y="19"
      class="title"
-     id="text25">1. Precision = 0.625, Recall ≈ 0.42</text>
+     id="text25">1. Precision = 0.63, Recall ≈ 0.42</text>
   <text
      x="143.41797"
      y="57"
@@ -171,7 +171,7 @@
      class="label-fn"
      id="text41"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-       id="tspan1252">false negatives</tspan></text>
+       id="tspan1252">False Negatives</tspan></text>
   <text
      x="353.7959"
      y="119"
@@ -179,7 +179,7 @@
      class="label-tn"
      id="text43"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-       id="tspan1254">true negatives</tspan></text>
+       id="tspan1254">True Negatives</tspan></text>
   <text
      x="168.7959"
      y="299"
@@ -191,13 +191,13 @@
        x="168.7959"
        y="299"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1302">true</tspan></tspan><tspan
+         id="tspan1302">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1309"
        x="168.7959"
        y="321.5"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1311">positives</tspan></tspan></text>
+         id="tspan1311">Positives</tspan></tspan></text>
   <text
      x="328.7959"
      y="299.51855"
@@ -209,13 +209,13 @@
        x="328.7959"
        y="299.51855"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1304">false</tspan></tspan><tspan
+         id="tspan1304">False</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1316"
        x="328.7959"
        y="322.01855"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1318">positives</tspan></tspan></text>
+         id="tspan1318">Positives</tspan></tspan></text>
   <circle
      cx="70.795898"
      cy="159"
@@ -406,7 +406,7 @@
      x="121.15094"
      y="789.08173"
      class="eq-bold"
-     id="text113">= 0.625</text>
+     id="text113">≈0.63</text>
   <text
      x="193.97061"
      y="702.59412"
@@ -511,7 +511,7 @@
      class="label-fn"
      id="text146"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-       id="tspan1256">false negatives</tspan></text>
+       id="tspan1256">False Negatives</tspan></text>
   <text
      x="813.7959"
      y="119"
@@ -519,7 +519,7 @@
      class="label-tn"
      id="text148"><tspan
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-       id="tspan1258">true negatives</tspan></text>
+       id="tspan1258">True Negatives</tspan></text>
   <g
      id="g9626"
      transform="translate(-15)">
@@ -543,29 +543,29 @@
        style="stroke:#3465a4;stroke-width:4" />
   </g>
   <text
-     x="618.7959"
+     x="603.46631"
      y="299"
      text-anchor="middle"
      class="label-tp"
      id="text150"><tspan
        sodipodi:role="line"
        id="tspan1323"
-       x="618.7959"
+       x="603.46631"
        y="299"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1320">true</tspan></tspan><tspan
+         id="tspan1320">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1325"
-       x="618.7959"
+       x="603.46631"
        y="321.5"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1327">positives</tspan></tspan></text>
+         id="tspan1327">Positives</tspan></tspan></text>
   <text
      x="813.7959"
-     y="315"
+     y="521"
      text-anchor="middle"
      class="label-note-gray"
-     id="text152">(false positives = 0)</text>
+     id="text152">(False Positives = 0)</text>
   <circle
      cx="530.7959"
      cy="159"
@@ -876,10 +876,10 @@
      style="stroke:#3465a4;stroke-width:4" />
   <text
      x="139.99557"
-     y="922.37714"
+     y="1328.2428"
      text-anchor="middle"
      class="label-note"
-     id="text249">(false negatives = 0)</text>
+     id="text249">(False Negatives = 0)</text>
   <text
      x="421.7959"
      y="1109.0349"
@@ -892,13 +892,13 @@
        x="421.7959"
        y="1109.0349"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1268">true</tspan></tspan><tspan
+         id="tspan1268">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1298"
        x="421.7959"
        y="1131.5349"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1300">negatives</tspan></tspan></text>
+         id="tspan1300">Negatives</tspan></tspan></text>
   <text
      x="421.7959"
      y="1197"
@@ -919,13 +919,13 @@
        x="143.7959"
        y="1109.1052"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1260">true</tspan></tspan><tspan
+         id="tspan1260">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1273"
        x="143.7959"
        y="1131.6052"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1275">positives</tspan></tspan></text>
+         id="tspan1275">Positives</tspan></tspan></text>
   <text
      x="308.7959"
      y="1109.6238"
@@ -936,12 +936,12 @@
        id="tspan1278"
        x="308.7959"
        y="1109.6238"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">false</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">False</tspan><tspan
        sodipodi:role="line"
        id="tspan1280"
        x="308.7959"
        y="1132.1238"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">positives</tspan></text>
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'">Positives</tspan></text>
   <circle
      cx="70.795898"
      cy="969"
@@ -1219,16 +1219,16 @@
      style="stroke:#3465a4;stroke-width:4" />
   <text
      x="603.42853"
-     y="920.53735"
+     y="1328.2428"
      text-anchor="middle"
      class="label-note"
-     id="text352">(false negatives = 0)</text>
+     id="text352">(False Negatives = 0)</text>
   <text
      x="806.06854"
-     y="920.73785"
+     y="1328.7379"
      text-anchor="middle"
      class="label-note-gray"
-     id="text358">(false positives = 0)</text>
+     id="text358">(False Positives = 0)</text>
   <circle
      cx="530.7959"
      cy="969"
@@ -1472,13 +1472,13 @@
        x="603.46631"
        y="1109.1052"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1260-7">true</tspan></tspan><tspan
+         id="tspan1260-7">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1273-5"
        x="603.46631"
        y="1131.6052"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1275-3">positives</tspan></tspan></text>
+         id="tspan1275-3">Positives</tspan></tspan></text>
   <text
      x="817.91754"
      y="1109.0349"
@@ -1491,13 +1491,13 @@
        x="817.91754"
        y="1109.0349"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1254-6">true</tspan></tspan><tspan
+         id="tspan1254-6">True</tspan></tspan><tspan
        sodipodi:role="line"
        id="tspan1416"
        x="817.91754"
        y="1131.5349"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'DejaVu Sans', Arial, Helvetica, sans-serif;-inkscape-font-specification:'DejaVu Sans, Arial, Helvetica, sans-serif Bold'"
-         id="tspan1418">negatives</tspan></tspan></text>
+         id="tspan1418">Negatives</tspan></tspan></text>
   <g
      id="g2850"
      transform="translate(18.308471,-75)">
@@ -1573,7 +1573,7 @@
      y="685.51331"
      id="text4686"><tspan
        sodipodi:role="line"
-       id="tspan4684"></tspan></text>
+       id="tspan4684" /></text>
   <g
      id="g4817"
      transform="translate(0,1.387146)">
